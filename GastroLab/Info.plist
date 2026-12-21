@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleURLName</key>
+			<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>nativeproduct</string>
+			</array>
+		</dict>
+	</array>
+    <key>NSAppTransportSecurity</key>
+    <dict>
+        <key>NSAllowsArbitraryLoads</key>
+        <true/>
+        <key>NSAllowsArbitraryLoadsInWebContent</key>
+        <true/>
+        <key>NSAllowsLocalNetworking</key>
+        <true/>
+        <key>NSIncludesSubdomains</key>
+        <true/>
+    </dict>
+    <key>NSCalendarsUsageDescription</key>
+    <string>This app uses the calendar to display and manage dates.</string>
+    <key>NSCameraUsageDescription</key>
+    <string>Scan your golf club membership QR code.</string>
+    <key>NSDocumentsFolderUsageDescription</key>
+    <string>This app needs access to documents folder to save and manage reports</string>
+    <key>NSDownloadsFolderUsageDescription</key>
+    <string>This app needs access to downloads folder to save reports</string>
+    <key>NSLocationWhenInUseUsageDescription</key>
+    <string>This app collects coarse location data to improve analytics and enhance user experience.</string>
+    <key>NSMicrophoneUsageDescription</key>
+    <string>This app requires access to your microphone to record audio.</string>
+    <key>NSPhotoLibraryAddUsageDescription</key>
+    <string>This app requires permission to save images to your photo library.</string>
+    <key>NSPhotoLibraryUsageDescription</key>
+    <string>This app requires access to your photo library to let you share images.</string>
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>remote-notification</string>
+	</array>
+</dict>
+</plist>
