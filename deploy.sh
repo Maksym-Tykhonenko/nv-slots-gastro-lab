@@ -2,7 +2,7 @@
 set -euo pipefail
 
 PROJECT_PATH="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
-REPO_URL="https://github.com/MaxTykhonenko/Joa-Casino-Royal-Ice12086.git"
+REPO_URL="https://github.com/MaxTykhonenko/nv-slots-gastro-lab.git"
 
 cd "$PROJECT_PATH"
 
